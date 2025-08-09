@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Ti ❤️</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Preload opcional del MP3 local: quitar si no existe para evitar errores -->
+    <!-- <link rel="preload" as="audio" href="assets/music/cancion.mp3" /> -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <script defer src="https://unpkg.com/three@0.159.0/build/three.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div id="scene-container"></div>
+
+    <div id="overlay">
+      <div class="aurora" aria-hidden="true"></div>
+      <div class="twinkles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <h1 class="romantic-title" aria-hidden="true">Para <em>Areli</em></h1>
+      <div class="ambient-hearts" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+      </div>
+      <div class="cows" aria-hidden="true">
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+        <i class="trail"><span class="cow">🐮</span></i>
+      </div>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Areli, abre este sobre">
+        <div class="pocket"></div>
+        <div class="ribbon" aria-hidden="true"></div>
+        <div class="bow" aria-hidden="true"><i></i></div>
+        <div class="letter">
+          <div class="letter-text">
+            <span class="name">Areli</span>
+            <span class="cta">Abre este sobre</span>
+          </div>
+          <div class="letter-content" aria-hidden="true">
+            <p id="typedLine1"></p>
+            <p id="typedLine2"></p>
+          </div>
+        </div>
+        <div class="flap"></div>
+        <div class="seal" aria-hidden="true"><span>❤</span></div>
+        <div class="float-hearts" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="sparkles" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div id="burst" aria-hidden="true"></div>
+      <!-- Config opcional (oculto) -->
+      <input id="nombre" type="hidden" value="Areli" />
+      <input id="ytUrl" type="hidden" />
+      <button id="startBtn" style="display:none">Comenzar</button>
+    </div>
+
+    <div id="message">
+      <span class="quote"><em>Espero te guste, lindo fin de semana</em></span>
+      <span class="signature"><em id="nombreSpan">Areli</em> <span class="heart">❤</span></span>
+    </div>
+
+    <audio id="bgm" src="assets/music/cancion.mp3" loop></audio>
+    <div id="yt-player" style="width:0;height:0;overflow:hidden;position:absolute;left:-9999px;"></div>
+  </body>
+  </html>
+
